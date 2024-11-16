@@ -1,4 +1,4 @@
-# EasyOpenVRUtil
+# bassoon
 
 かゆいところに微妙に手が届かないSteam VR Pluginの仕様を見て、  
 補助ライブラリを作りたくなりました。
@@ -27,7 +27,7 @@ http://creativecommons.org/publicdomain/zero/1.0/deed.ja
  
 # 使い方
 こちらを参照してください。  
-https://github.com/gpsnmeajp/EasyOpenVRUtil/wiki
+https://github.com/gpsnmeajp/bassoon/wiki
 
 # 連絡・寄付・その他
 https://sabowl.sakura.ne.jp/gpsnmeajp/
